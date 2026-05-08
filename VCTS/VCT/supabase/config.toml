@@ -1,0 +1,4 @@
+project_id = "mxpnudxslmativsjdsgy"
+
+[functions.process-audio]
+verify_jwt = false
